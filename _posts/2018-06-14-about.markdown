@@ -18,7 +18,7 @@ Before Columbia, I completed my B.A. in Economics and Math at Swarthmore College
 
 Outside of research, I enjoy biking, climbing, and cooking the occasional biryani. My simple pleasures include watching stand up comedy, instant coffee (sue me), sunny rooms, and saffron.  
 
-For more information, see my [resume]({{ site.baseurl }}/files/Resume_Tushar_Kundu.pdf) or email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
+For more information, see my [CV]({{ site.baseurl }}/files/CV_TKundu.pdf) or email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
 
 
