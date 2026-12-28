@@ -1,0 +1,117 @@
+.about-page {
+  .advisor-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .advisor-row {
+    padding: .65rem 0;
+  }
+
+  .advisor-row + .advisor-row {
+    border-top: 1px solid #e3e9ed;
+  }
+
+  .advisor-name {
+    font-weight: 600;
+  }
+
+  .advisor-role {
+    margin: 0;
+    color: #465766;
+  }
+
+  .advisor-email {
+    font-size: .875rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+.teaching-page {
+  h4 {
+    margin: .9rem 0 .2rem;
+    color: #1c2935;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  h3 + p {
+    margin-top: .65rem;
+  }
+
+  .teaching-courses,
+  .course-evaluations ul,
+  .student-quotes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .teaching-course {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .25rem 1rem;
+    padding: .55rem 0;
+    border-bottom: 1px solid #e3e9ed;
+  }
+
+  @media (max-width: 600px) {
+    .teaching-course {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  .course-name {
+    display: block;
+  }
+
+  .course-level,
+  .course-evaluations,
+  .teaching-award span,
+  .student-quotes figcaption {
+    color: #465766;
+    font-size: .875rem;
+  }
+
+  .course-evaluations,
+  .course-evaluations ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .15rem .65rem;
+  }
+
+  .teaching-award span {
+    display: inline-block;
+    margin-left: .45rem;
+  }
+
+  .student-quotes li + li {
+    border-top: 1px solid #e3e9ed;
+  }
+
+  .student-quotes figure {
+    margin: 0;
+    padding: .65rem 0;
+  }
+
+  .student-quotes blockquote {
+    margin: 0 0 .4rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    font-style: italic;
+    font-weight: 400;
+    text-align: left;
+  }
+
+  .student-quotes blockquote p {
+    margin: 0;
+  }
+}

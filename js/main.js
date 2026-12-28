@@ -25,14 +25,30 @@ $(document).ready(function () {
     $('.panel-cover').addClass('panel-cover--collapsed')
   }
 
-  $('.btn-mobile-menu').click(function () {
-    $('.navigation-wrapper').toggleClass('visible animated bounceInDown')
-    $('.btn-mobile-menu__icon').toggleClass('icon-list icon-x-circle animated fadeIn')
+  var menuButton = $('.btn-mobile-menu')
+  var navigation = $('#site-navigation')
+
+  function setMenuOpen (open) {
+    navigation.toggleClass('visible animated bounceInDown', open)
+    menuButton.attr('aria-expanded', String(open))
+    menuButton.find('.btn-mobile-menu__icon')
+      .toggleClass('icon-list', !open)
+      .toggleClass('icon-x-circle', open)
+  }
+
+  menuButton.click(function () {
+    setMenuOpen(menuButton.attr('aria-expanded') !== 'true')
   })
 
-  $('.navigation-wrapper .blog-button').click(function () {
-    $('.navigation-wrapper').toggleClass('visible')
-    $('.btn-mobile-menu__icon').toggleClass('icon-list icon-x-circle animated fadeIn')
+  navigation.find('.blog-button').click(function () {
+    setMenuOpen(false)
+  })
+
+  menuButton.add(navigation).on('keydown', function (event) {
+    if (event.key === 'Escape' && menuButton.attr('aria-expanded') === 'true') {
+      setMenuOpen(false)
+      menuButton.focus()
+    }
   })
 
 })
