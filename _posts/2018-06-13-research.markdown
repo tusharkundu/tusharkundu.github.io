@@ -17,7 +17,7 @@ tags: [jekyll]
 <ul class="paper-list" role="list">
 <li>
 <h4 class="paper-title" id="paper-want"><a href="https://www.nber.org/system/files/working_papers/w33846/w33846.pdf" target="_blank" rel="noopener noreferrer">What Do People Want?</a></h4>
-<div class="paper-authors">with Daniel J. Benjamin, Kristen B. Cooper, Ori Heffetz, and Miles Kimball (2027)</div>
+<div class="paper-authors">with <a href="https://www.danieljbenjamin.com/" target="_blank" rel="noopener noreferrer">Daniel J. Benjamin</a>, <a href="https://sites.google.com/site/kristenbcooper/" target="_blank" rel="noopener noreferrer">Kristen B. Cooper</a>, <a href="https://users.nber.org/~heffetz/" target="_blank" rel="noopener noreferrer">Ori Heffetz</a>, and <a href="https://blog.supplysideliberal.com/about/" target="_blank" rel="noopener noreferrer">Miles Kimball</a> (2027)</div>
 <div class="paper-status">Accepted, Proceedings of the National Academy of Sciences</div>
 <div class="paper-actions">
 <div class="paper-resources">
@@ -51,7 +51,7 @@ tags: [jekyll]
 
 <li>
 <h4 class="paper-title" id="paper-discrimination">Measuring Statistical, Taste-Based, and Belief-Based Discrimination in AI and Human Decision Making</h4>
-<div class="paper-authors">with Peter Bergman, Kadeem Noray, and <a href="https://bill-wang-metrics.github.io/" target="_blank" rel="noopener noreferrer">Bill Wang</a></div>
+<div class="paper-authors">with <a href="https://www.learningcollider.org/peter-bergman" target="_blank" rel="noopener noreferrer">Peter Bergman</a>, <a href="https://kadeemnoray.com/" target="_blank" rel="noopener noreferrer">Kadeem Noray</a>, and <a href="https://bill-wang-metrics.github.io/" target="_blank" rel="noopener noreferrer">Bill Wang</a></div>
 <div class="paper-actions">
 <div class="paper-resources">
 <a href="{{ site.baseurl }}/files/explainable_AI_dec2024.pdf" target="_blank" rel="noopener noreferrer">Slides</a>
@@ -65,7 +65,7 @@ tags: [jekyll]
 
 <li>
 <h4 class="paper-title" id="paper-last-mile">Closing the Last Mile: Norms and Expectations in Women's Job Uptake</h4>
-<div class="paper-authors">with Uditi Karna and Akanksha Vardani</div>
+<div class="paper-authors">with <a href="https://econ.columbia.edu/econpeople/uditi-karna/" target="_blank" rel="noopener noreferrer">Uditi Karna</a> and <a href="https://akankshavardani.github.io/" target="_blank" rel="noopener noreferrer">Akanksha Vardani</a></div>
 <div class="paper-actions">
 <details class="paper-details">
 <summary id="abstract-last-mile" aria-labelledby="abstract-last-mile paper-last-mile">Abstract</summary>
@@ -76,7 +76,7 @@ tags: [jekyll]
 
 <li>
 <h4 class="paper-title" id="paper-choices">Preferences and Educational Choices of the Youth</h4>
-<div class="paper-authors">with Daniel Carvajal, Ellen Sahlström, Matti Sarvimäki, Mikko Silliman</div>
+<div class="paper-authors">with <a href="https://danielcarvajalz.github.io/" target="_blank" rel="noopener noreferrer">Daniel Carvajal</a>, <a href="https://sites.google.com/view/ellensahlstrom/home" target="_blank" rel="noopener noreferrer">Ellen Sahlström</a>, <a href="https://matti-sarvimaki.github.io/" target="_blank" rel="noopener noreferrer">Matti Sarvimäki</a>, <a href="https://sites.google.com/site/mikkosilliman" target="_blank" rel="noopener noreferrer">Mikko Silliman</a></div>
 <div class="paper-status">(Funded by EDUCA Flagship, Research Council of Finland)</div>
 <div class="paper-actions">
 <details class="paper-details">
@@ -90,7 +90,7 @@ We study how youths’ preferences over life outcomes—e.g., financial gains, s
 
 <li>
 <h4 class="paper-title" id="paper-well-being">Well-being in School and Academic Achievement</h4>
-<div class="paper-authors">with Daniel Carvajal, Ellen Sahlström, Matti Sarvimäki, Mikko Silliman</div>
+<div class="paper-authors">with <a href="https://danielcarvajalz.github.io/" target="_blank" rel="noopener noreferrer">Daniel Carvajal</a>, <a href="https://sites.google.com/view/ellensahlstrom/home" target="_blank" rel="noopener noreferrer">Ellen Sahlström</a>, <a href="https://matti-sarvimaki.github.io/" target="_blank" rel="noopener noreferrer">Matti Sarvimäki</a>, <a href="https://sites.google.com/site/mikkosilliman" target="_blank" rel="noopener noreferrer">Mikko Silliman</a></div>
 <div class="paper-status">(Funded by EDUCA Flagship, Research Council of Finland)</div>
 <div class="paper-actions">
 <details class="paper-details">
@@ -104,7 +104,7 @@ We study how youths’ preferences over life outcomes—e.g., financial gains, s
 
 <li>
 <h4 class="paper-title" id="paper-teachaide">TeachAIde - Improving Teacher Agency and Student Outcomes through Hypercontextualized Generative AI Chatbots</h4>
-<div class="paper-authors">with Palaash Bhargava, Chandraditya Raj, and Tarang Tripathi</div>
+<div class="paper-authors">with <a href="https://sites.google.com/view/palaashbhargava" target="_blank" rel="noopener noreferrer">Palaash Bhargava</a>, <a href="https://loop.frontiersin.org/people/3154514/overview" target="_blank" rel="noopener noreferrer">Chandraditya Raj</a>, and <a href="https://sites.google.com/view/tarangtripathi" target="_blank" rel="noopener noreferrer">Tarang Tripathi</a></div>
 <div class="paper-status">(Pilot and Scoping Ongoing)</div>
 </li>
 </ul>
