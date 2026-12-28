@@ -24,20 +24,16 @@ tags: [jekyll]
 </li>
 </ul>
 
-<h4 id="dissertation-research"><strong>Dissertation Research</strong></h4>
+<h4 id="works-in-progress"><strong>Works in Progress</strong></h4>
 <ul>
 <li>
 <div class="paper-title"><a href="{{ site.baseurl }}/files/JMP_TKundu.pdf" target="_blank" rel="noopener noreferrer">What Skills Do Families Want? Informing Teachers About Parent Priorities in Skill Development</a></div>
 <p class="paper-abstract">When a student is weak in a skill, a key question is why: is it because the skill is hard to learn (costs) or because it has low value to the family (benefits)? Parents have insight into which skills hold value for their child, but large class sizes and informal communication limit teachers' access to this information. In this paper, I provide teachers with structured parent information through a field experiment. I survey 3,404 parents across five private schools in India to measure parents' perceptions of their children's skill levels and preferences for improvement across academic and socioemotional domains. Parents vary in their preferences over which skills to improve, but on average prefer improving their children's weaker skills. I develop a structural model of skill development showing that this pattern indicates learning costs, rather than family values, primarily drive observed specialization. I elicit teachers' beliefs about parent preferences and find little alignment with actual parent views, even at the classroom level. I randomize teacher access to parent survey data via a web portal. Treatment shifts student specialization toward parent-prioritized skills, with larger effects where baseline teacher beliefs were most inaccurate. Structural estimation corroborates these patterns and enables policy counterfactuals quantifying welfare gains from better cost-benefit alignment. The results demonstrate that structured parent feedback enables teachers to target instruction toward what families value most.</p>
 </li>
-</ul> 
 
-<h4 id="works-in-progress"><strong>Works in Progress</strong></h4>
-
-<ul>
 <li>
-<div class="paper-title">AI and Human Decision-Making in Hiring <a href="{{ site.baseurl }}/files/explainable_AI_dec2024.pdf" target="_blank" rel="noopener noreferrer" style="font-size: 0.9em; margin-left: 8px;">[Slides]</a></div>
-<div class="paper-authors">with Peter Bergman and Kadeem Noray</div>
+<div class="paper-title">Measuring Statistical, Taste-Based, and Belief-Based Discrimination in AI and Human Decision Making <a href="{{ site.baseurl }}/files/explainable_AI_dec2024.pdf" target="_blank" rel="noopener noreferrer" style="font-size: 0.9em; margin-left: 8px;">[Slides]</a></div>
+<div class="paper-authors">with Peter Bergman, Kadeem Noray, and <a href="https://bill-wang-metrics.github.io/" target="_blank" rel="noopener noreferrer">Bill Wang</a></div>
 <p class="paper-abstract">Increasingly, AI is being used as a gatekeeper to key areas that affect economic mobility. AI is screening applicants for jobs, loans, healthcare and housing. Generative AI has accelerated this trend; its pre-trained models can readily be deployed across a variety of contexts. However, there are concerns that these models discriminate against protected groups. We construct a model of applicant selection that distinguishes between different forms of discrimination -- taste-based discrimination, statistical discrimination, and biased beliefs -- at the employer or recruiter level. We collect data that allow us to record resume review and hiring outcomes for applicant profiles and overcome the selection issue of observing hiring outcomes only for interviewed applicants. We compare AI decision making to the distribution of human decision makers and use the model to simulate policies such as blinding resume characteristics ("ban the box") and to build non-discriminatory screening algorithms.</p>
 </li>
 
@@ -70,3 +66,6 @@ We study how youths’ preferences over life outcomes—e.g., financial gains, s
 <div class="paper-authors">with Palaash Bhargava, Chandraditya Raj, and Tarang Tripathi</div>
 <div class="paper-status">(Pilot and Scoping Ongoing)</div>
 </li>
+</ul>
+
+</div>
