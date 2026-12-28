@@ -1,3 +1,8 @@
+$deep-teal: #0b6055;
+$link-teal: #10695e;
+$copper: #994821;
+$light-copper: #e9a873;
+
 .post {
   color: #1c2935;
   font-family: system-ui, sans-serif;
@@ -13,6 +18,7 @@
   }
 
   h2 {
+    color: $deep-teal;
     font-size: 2.2rem;
     font-weight: bold;
     margin: 0 0 0.65em;
@@ -25,8 +31,8 @@
   }
 
   h3 {
-    border-bottom: 1px solid #c8d7df;
-    color: #205b79;
+    border-bottom: 1px solid #cdded8;
+    color: $copper;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.09em;
@@ -36,20 +42,32 @@
   }
 
   a {
-    color: #205b79;
+    color: $link-teal;
     text-decoration: underline;
     text-underline-offset: 0.13em;
 
     &:hover {
-      color: #163f55;
+      color: $copper;
       text-decoration-thickness: 2px;
     }
 
     &:focus-visible {
-      outline: 2px solid #205b79;
+      outline: 2px solid $link-teal;
       outline-offset: 3px;
     }
   }
+}
+
+.panel-cover--overlay {
+  background: linear-gradient(140deg, rgba(26, 61, 56, 0.72), rgba(7, 23, 21, 0.94));
+}
+
+.panel-cover__divider--secondary {
+  border-color: $light-copper;
+}
+
+.panel-cover .navigation__item a:hover {
+  border-color: $light-copper;
 }
 
 .btn-mobile-menu {
@@ -131,6 +149,8 @@
       &[aria-current="page"] {
         background-color: transparent;
         text-decoration: underline;
+        text-decoration-color: $light-copper;
+        text-decoration-thickness: 2px;
         text-underline-offset: 0.3em;
       }
     }

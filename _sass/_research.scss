@@ -30,7 +30,7 @@
       text-decoration: none;
 
       &:hover, &:focus {
-        color: #205b79;
+        color: $copper;
         text-decoration: underline;
       }
     }
@@ -75,7 +75,7 @@
 
   .paper-details {
     summary {
-      color: #205b79;
+      color: $link-teal;
       cursor: pointer;
       gap: 0.4em;
       list-style: none;
@@ -94,6 +94,7 @@
       }
 
       &:hover {
+        color: $copper;
         text-decoration: underline;
       }
     }
@@ -104,7 +105,7 @@
   }
 
   summary:focus-visible {
-    outline: 2px solid #205b79;
+    outline: 2px solid $link-teal;
     outline-offset: 3px;
   }
 
